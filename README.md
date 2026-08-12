@@ -53,6 +53,8 @@ Classroom Playlist
 |Smooth Criminal|Luca Stricagnoli|Instrumental cover of Michael Jackson|
 |Dos Oruguitas|Steven Joseph|Instrumental cover from Encanto|
 |The Streetbeater|Quincy Jones|TV theme from Sanford & Son|
+|My Rifle, My Pony, and Me|Dean Martin with Ricky Nelson|from the movie Rio Bravo|
+|Man of Constant Sorrow|Geoff Castellucci||
 
 
 

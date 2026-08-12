@@ -50,6 +50,8 @@ Classroom Playlist
 
 |Track Title|Artist|Notes|
 |-----------|------|-----|
+|Smooth Criminal|Luca Stricagnoli|Instrumental cover of Michael Jackson|
+|Dos Oruguitas|Steven Joseph|Instrumental cover from Encanto|
 
 
 

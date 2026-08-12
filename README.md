@@ -52,6 +52,8 @@ Classroom Playlist
 |-----------|------|-----|
 |Smooth Criminal|Luca Stricagnoli|Instrumental cover of Michael Jackson|
 |Dos Oruguitas|Steven Joseph|Instrumental cover from Encanto|
+|The Streetbeater|Quincy Jones|TV theme from Sanford & Son|
+
 
 
 

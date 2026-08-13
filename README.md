@@ -55,7 +55,8 @@ Classroom Playlist
 |The Streetbeater|Quincy Jones|TV theme from Sanford & Son|
 |My Rifle, My Pony, and Me|Dean Martin with Ricky Nelson|from the movie Rio Bravo|
 |Man of Constant Sorrow|Geoff Castellucci||
-
+|City of New Orleans|Arlo Guthrie||
+|Midnight Train to Georgia|Gladys Knight and the Pips||
 
 
 

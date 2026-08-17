@@ -7,6 +7,10 @@ vlowe@salesforce.com
 -------------------------------------------------------------------------------------------------------------------
 Trailhead Academy:			https://trailheadacademy.salesforce.com/my-learning
 
+Cloudshare login link: https://use.cloudshare.com/Class/g2rek
+
+Passphrase: Phil the Shy Zebra
+
 -------------------------------------------------------------------------------------------------------------------
 Survey Link:			https://www.research.net/r/trailheadacademy
 
